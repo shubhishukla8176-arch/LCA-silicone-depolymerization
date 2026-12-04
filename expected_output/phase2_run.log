@@ -1,0 +1,55 @@
+Tools loaded
+TEST 1 triangular recursion against the null eigenvector of a dense A (N = 120)
+       smallest |eigenvalue| 1.06e-13 against scale 1.01e+03, max |difference| 2.78e-17, column sum max 5.66e-13, entries nonnegative True
+TEST 2 conservation of siloxane units and chain number along the trajectory (N = 900, grid truncation only)
+       X=0.3  unit drift -8.20e-06   chain number drift -5.15e-07
+       X=0.6  unit drift -9.96e-06   chain number drift -6.26e-07
+       X=0.9  unit drift -1.00e-05   chain number drift -6.29e-07
+TEST 3 chain end unzipping limit (only D4, no redistribution). Fast exchange makes active ends follow the chain number
+       distribution, so units are lost at 4 per unit theta times the fraction f of chains longer than 4.
+       Prediction dMn/dtheta = -4 f / P0 with f from the mean of the end point distributions, against the simulated slope
+       X=0.1  simulated slope -212.46   predicted -212.69   relative difference 1.07e-03
+       X=0.2  simulated slope -189.03   predicted -189.28   relative difference 1.34e-03
+       X=0.3  simulated slope -165.59   predicted -165.88   relative difference 1.73e-03
+       X=0.4  simulated slope -142.14   predicted -142.47   relative difference 2.32e-03
+       X=0.5  simulated slope -118.67   predicted -119.07   relative difference 3.29e-03
+TEST 4 full model without the LCA (dynamic active ends, initiation by base cleavage of a random Si-O bond, neutralisation k_t) against the LCA at equal conversion X = 0.5
+       k_t     k_t/(alpha P)   nu backbiting per initiation   L1 error linear distribution    L1 error cyclic spectrum    rel error Mn
+         1e-05     1.00e-08           4.14e+05                2.666e-05                       8.748e-07           3.501e-06
+         1e-04     1.00e-07           4.11e+04                5.139e-05                       3.310e-06           3.715e-05
+         1e-03     1.00e-06           3.88e+03                4.724e-04                       4.035e-05           3.914e-04
+         1e-02     1.00e-05                289                6.095e-03                       4.732e-04           5.004e-03
+         1e-01     1.00e-04                 26                6.844e-02                       5.240e-03           5.335e-02
+         3e-01     3.00e-04                8.3                2.194e-01                       1.654e-02           1.525e-01
+done None
+done Moderate
+done Strong
+                              Ring weights      D3  ...  D6 to D10  D11 to D40
+0             Untuned, all rings (default)   0.424  ...     0.1858     0.08142
+1                           Untuned, no D3       0  ...     0.3203      0.1389
+2  Tuned s3 = s5 = 0.05 (sensitivity only) 0.04366  ...    0.06789     0.02973
+
+[3 rows x 6 columns]
+Saved Phase2_no_fitting_results.xlsx and three figures
+Not running in Colab, the files are in the current folder
+zeta3/zeta4 at 150C 0.0432
+D3 at 150C z3=0.0432 num asformed D3,D4,D5,D6-10,D11+ [ 2.4 52.5 30.  12.3  2.8] D3-5 [ 2.9 61.8 35.3]
+D3 at 150C z3=0.0432 wt asformed D3,D4,D5,D6-10,D11+ [ 1.5 42.  30.  15.7 10.8] D3-5 [ 2.  57.2 40.8]
+D3 at 140C dH=3 z3=0.0397 num asformed D3,D4,D5,D6-10,D11+ [ 2.2 52.6 30.  12.3  2.9] D3-5 [ 2.6 62.  35.4]
+D3 at 140C dH=3 z3=0.0397 wt asformed D3,D4,D5,D6-10,D11+ [ 1.3 42.1 30.  15.8 10.8] D3-5 [ 1.8 57.3 40.9]
+D3 at 60C dH=3 z3=0.0165 num asformed D3,D4,D5,D6-10,D11+ [ 0.9 53.3 30.4 12.4  2.9] D3-5 [ 1.1 62.9 35.9]
+D3 at 60C dH=3 z3=0.0165 wt asformed D3,D4,D5,D6-10,D11+ [ 0.6 42.4 30.3 15.9 10.9] D3-5 [ 0.8 57.9 41.3]
+D3 at 60C dH=9 z3=0.0024 num asformed D3,D4,D5,D6-10,D11+ [ 0.1 53.7 30.7 12.5  2.9] D3-5 [ 0.2 63.5 36.3]
+D3 at 60C dH=9 z3=0.0024 wt asformed D3,D4,D5,D6-10,D11+ [ 0.1 42.6 30.4 16.  10.9] D3-5 [ 0.1 58.3 41.6]
+D3 at 140C dH=9 z3=0.0334 num asformed D3,D4,D5,D6-10,D11+ [ 1.9 52.8 30.1 12.3  2.9] D3-5 [ 2.2 62.2 35.5]
+D3 at 140C dH=9 z3=0.0334 wt asformed D3,D4,D5,D6-10,D11+ [ 1.1 42.2 30.1 15.8 10.8] D3-5 [ 1.5 57.4 41. ]
+PDI e0=.3 X=.9 4.11
+PDI e0=0 9.46
+---- sensitivity
+X 0.1 D4 num % 52.2
+X 0.5 D4 num % 52.5
+X 0.9 D4 num % 52.8
+Mn0 15 D4 num % 55.2
+Mn0 30 D4 num % 53.5
+Mn0 60 D4 num % 52.5
+exit 0

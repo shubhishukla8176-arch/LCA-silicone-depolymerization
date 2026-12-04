@@ -1,0 +1,49 @@
+Tools loaded
+Temperature in K        866.48
+h1, h2, h3              201506399.9722714 428755901.5694512 31981712.8231428
+scission constant zc    4941078.9549004175
+Largest difference between the two methods, relative to the largest radical 1.1564823173178714e-17
+Functions ready
+Largest difference between recursion and null space after integration 9.566791803194974e-13
+
+tau 0.36   paraffin C2 0.0284   paraffin C14 0.0111   olefin C14 0.0207   conversion of C16 30.2 percent
+tau 0.72   paraffin C2 0.0515   paraffin C14 0.0156   olefin C14 0.0352   conversion of C16 51.3 percent
+tau 1.16   paraffin C2 0.0744   paraffin C14 0.0164   olefin C14 0.0470   conversion of C16 68.7 percent
+Paraffins, mol per litre
+               tau 0.36  tau 0.72  tau 1.16
+Carbon number                              
+1               0.02877   0.05223   0.07559
+2               0.02844   0.05153   0.07439
+3               0.02767   0.04989   0.07156
+4                0.0266   0.04757   0.06752
+5               0.02527   0.04468   0.06246
+6               0.02374   0.04134   0.05665
+7               0.02206   0.03771   0.05043
+8                0.0203   0.03395   0.04414
+9               0.01853   0.03022   0.03804
+10              0.01678   0.02663   0.03237
+11               0.0151   0.02326   0.02725
+12              0.01352   0.02019   0.02275
+13              0.01204   0.01739   0.01883
+14               0.0111   0.01562   0.01638
+Olefins, mol per litre
+               tau 0.36  tau 0.72  tau 1.16
+Carbon number                              
+2               0.02877   0.05223   0.07559
+3               0.02844   0.05153   0.07439
+4                 0.028   0.05059   0.07276
+5               0.02747   0.04944   0.07076
+6               0.02686   0.04812   0.06845
+7               0.02618   0.04665    0.0659
+8               0.02545   0.04507   0.06319
+9               0.02469   0.04342    0.0604
+10               0.0239   0.04174   0.05759
+11               0.0231   0.04006   0.05483
+12               0.0223    0.0384   0.05214
+13              0.02151   0.03679   0.04958
+14              0.02071   0.03516   0.04703
+15              0.02071   0.03516   0.04703
+Saved Phase1_no_fitting_results.xlsx and fig1_no_fitting.png
+Not running in Colab, the files are in the current folder
+Appendix is off
+exit 0
